@@ -1,0 +1,327 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A71E00000000000000000200 /* Address.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71E00000000000000000100 /* Address.swift */; };
+		A71E00000000000000000201 /* Browser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71E00000000000000000101 /* Browser.swift */; };
+		A71E00000000000000000202 /* Library.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71E00000000000000000102 /* Library.swift */; };
+		A71E00000000000000000203 /* Reader.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71E00000000000000000103 /* Reader.swift */; };
+		A71E00000000000000000204 /* Search.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71E00000000000000000104 /* Search.swift */; };
+		A71E00000000000000000205 /* Transport.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71E00000000000000000105 /* Transport.swift */; };
+		A71E00000000000000000206 /* KiteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71E00000000000000000106 /* KiteApp.swift */; };
+		A71E00000000000000000207 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71E00000000000000000107 /* HomeView.swift */; };
+		A71E00000000000000000208 /* LibraryViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71E00000000000000000108 /* LibraryViews.swift */; };
+		A71E00000000000000000209 /* PageTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71E00000000000000000109 /* PageTools.swift */; };
+		A71E00000000000000000210 /* PageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71E00000000000000000110 /* PageView.swift */; };
+		A71E00000000000000000211 /* ReaderImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71E00000000000000000111 /* ReaderImage.swift */; };
+		A71E00000000000000000212 /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71E00000000000000000112 /* SearchView.swift */; };
+		A71E00000000000000000213 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71E00000000000000000113 /* SettingsView.swift */; };
+		A71E00000000000000000214 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A71E00000000000000000114 /* Assets.xcassets */; };
+		A71E00000000000000000215 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A71E00000000000000000115 /* PrivacyInfo.xcprivacy */; };
+		A71E00000000000000000216 /* SwiftSoup.txt in Resources */ = {isa = PBXBuildFile; fileRef = A71E00000000000000000116 /* SwiftSoup.txt */; };
+		A71E00000000000000000006 /* SwiftSoup in Frameworks */ = {isa = PBXBuildFile; productRef = A71E00000000000000000005 /* SwiftSoup */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A71E00000000000000000003 /* Kite.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Kite.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A71E00000000000000000100 /* Address.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Address.swift; sourceTree = "<group>"; };
+		A71E00000000000000000101 /* Browser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Browser.swift; sourceTree = "<group>"; };
+		A71E00000000000000000102 /* Library.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Library.swift; sourceTree = "<group>"; };
+		A71E00000000000000000103 /* Reader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reader.swift; sourceTree = "<group>"; };
+		A71E00000000000000000104 /* Search.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Search.swift; sourceTree = "<group>"; };
+		A71E00000000000000000105 /* Transport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transport.swift; sourceTree = "<group>"; };
+		A71E00000000000000000106 /* KiteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KiteApp.swift; sourceTree = "<group>"; };
+		A71E00000000000000000107 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		A71E00000000000000000108 /* LibraryViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryViews.swift; sourceTree = "<group>"; };
+		A71E00000000000000000109 /* PageTools.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageTools.swift; sourceTree = "<group>"; };
+		A71E00000000000000000110 /* PageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageView.swift; sourceTree = "<group>"; };
+		A71E00000000000000000111 /* ReaderImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderImage.swift; sourceTree = "<group>"; };
+		A71E00000000000000000112 /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		A71E00000000000000000113 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A71E00000000000000000114 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A71E00000000000000000115 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		A71E00000000000000000116 /* SwiftSoup.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = SwiftSoup.txt; sourceTree = "<group>"; };
+		A71E00000000000000000117 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		A71E00000000000000000010 = {
+			isa = PBXGroup;
+			children = (
+				A71E00000000000000000011 /* KiteCore */,
+				A71E00000000000000000012 /* Watch */,
+				A71E00000000000000000013 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A71E00000000000000000011 /* KiteCore */ = {
+			isa = PBXGroup;
+			children = (
+				A71E00000000000000000100 /* Address.swift */,
+				A71E00000000000000000101 /* Browser.swift */,
+				A71E00000000000000000102 /* Library.swift */,
+				A71E00000000000000000103 /* Reader.swift */,
+				A71E00000000000000000104 /* Search.swift */,
+				A71E00000000000000000105 /* Transport.swift */,
+			);
+			name = KiteCore;
+			path = "Sources/KiteCore";
+			sourceTree = "<group>";
+		};
+		A71E00000000000000000012 /* Watch */ = {
+			isa = PBXGroup;
+			children = (
+				A71E00000000000000000106 /* KiteApp.swift */,
+				A71E00000000000000000107 /* HomeView.swift */,
+				A71E00000000000000000108 /* LibraryViews.swift */,
+				A71E00000000000000000109 /* PageTools.swift */,
+				A71E00000000000000000110 /* PageView.swift */,
+				A71E00000000000000000111 /* ReaderImage.swift */,
+				A71E00000000000000000112 /* SearchView.swift */,
+				A71E00000000000000000113 /* SettingsView.swift */,
+				A71E00000000000000000114 /* Assets.xcassets */,
+				A71E00000000000000000115 /* PrivacyInfo.xcprivacy */,
+				A71E00000000000000000116 /* SwiftSoup.txt */,
+				A71E00000000000000000117 /* Info.plist */,
+			);
+			name = Watch;
+			path = "Watch";
+			sourceTree = "<group>";
+		};
+		A71E00000000000000000013 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A71E00000000000000000003 /* Kite.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A71E00000000000000000002 /* Kite */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A71E00000000000000000031 /* Build configuration list for PBXNativeTarget Kite */;
+			buildPhases = (
+				A71E00000000000000000020 /* Sources */,
+				A71E00000000000000000021 /* Frameworks */,
+				A71E00000000000000000022 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = Kite;
+			packageProductDependencies = (
+				A71E00000000000000000005 /* SwiftSoup */,
+			);
+			productName = Kite;
+			productReference = A71E00000000000000000003 /* Kite.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A71E00000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					A71E00000000000000000002 = {
+						CreatedOnToolsVersion = 26.0;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = A71E00000000000000000030 /* Build configuration list for PBXProject Kite */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = A71E00000000000000000010;
+			packageReferences = (
+				A71E00000000000000000004 /* XCRemoteSwiftPackageReference "SwiftSoup" */,
+			);
+			productRefGroup = A71E00000000000000000013 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A71E00000000000000000002 /* Kite */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A71E00000000000000000020 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A71E00000000000000000200 /* Address.swift in Sources */,
+				A71E00000000000000000201 /* Browser.swift in Sources */,
+				A71E00000000000000000202 /* Library.swift in Sources */,
+				A71E00000000000000000203 /* Reader.swift in Sources */,
+				A71E00000000000000000204 /* Search.swift in Sources */,
+				A71E00000000000000000205 /* Transport.swift in Sources */,
+				A71E00000000000000000206 /* KiteApp.swift in Sources */,
+				A71E00000000000000000207 /* HomeView.swift in Sources */,
+				A71E00000000000000000208 /* LibraryViews.swift in Sources */,
+				A71E00000000000000000209 /* PageTools.swift in Sources */,
+				A71E00000000000000000210 /* PageView.swift in Sources */,
+				A71E00000000000000000211 /* ReaderImage.swift in Sources */,
+				A71E00000000000000000212 /* SearchView.swift in Sources */,
+				A71E00000000000000000213 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A71E00000000000000000021 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A71E00000000000000000006 /* SwiftSoup in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A71E00000000000000000022 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A71E00000000000000000214 /* Assets.xcassets in Resources */,
+				A71E00000000000000000215 /* PrivacyInfo.xcprivacy in Resources */,
+				A71E00000000000000000216 /* SwiftSoup.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A71E00000000000000000040 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				SDKROOT = watchos;
+				SWIFT_VERSION = 6.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A71E00000000000000000041 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				SDKROOT = watchos;
+				SWIFT_VERSION = 6.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A71E00000000000000000042 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Watch/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Kite;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.orhamelec.Kite;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = NO;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		A71E00000000000000000043 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Watch/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Kite;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.orhamelec.Kite;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = NO;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A71E00000000000000000030 /* Build configuration list for PBXProject Kite */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A71E00000000000000000040 /* Debug */,
+				A71E00000000000000000041 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A71E00000000000000000031 /* Build configuration list for PBXNativeTarget Kite */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A71E00000000000000000042 /* Debug */,
+				A71E00000000000000000043 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A71E00000000000000000004 /* XCRemoteSwiftPackageReference "SwiftSoup" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/scinfu/SwiftSoup.git";
+			requirement = {
+				kind = exactVersion;
+				version = 2.15.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A71E00000000000000000005 /* SwiftSoup */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A71E00000000000000000004 /* XCRemoteSwiftPackageReference "SwiftSoup" */;
+			productName = SwiftSoup;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A71E00000000000000000001 /* Project object */;
+}
